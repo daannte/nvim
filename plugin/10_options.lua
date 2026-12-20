@@ -5,7 +5,7 @@ g.mapleader = " "
 g.maplocalleader = " "
 
 -- Line numbers
-o.number = false
+o.number = true
 o.relativenumber = false
 
 -- Use indentation of 2 spaces
