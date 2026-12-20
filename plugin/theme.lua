@@ -6,7 +6,6 @@ vim.pack.add({
 
 require("cendre").setup({
   background = "soft",
-  italic = false,
 })
 vim.cmd.colorscheme("cendre")
 
